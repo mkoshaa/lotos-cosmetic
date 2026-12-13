@@ -48,7 +48,7 @@
       <div class="hero-text">
         <span class="eyebrow">Магазин косметики</span>
         <h1>Косметика, которую приятно выбирать</h1>
-        <p class="lead">Lotos — уход и макияж в одном месте. Выберите товары в каталоге и отправьте заказ в WhatsApp: мы ответим, уточним детали и подтвердим заказ.</p>
+        <p class="lead">Lotos — уход и макияж, одежда в одном месте. Выберите товары в каталоге и отправьте заказ в WhatsApp: мы ответим, уточним детали и подтвердим заказ.</p>
         <div class="hero-actions">
           <a href="#catalog" class="btn btn-accent btn-lg">Смотреть каталог</a>
           <a href="#" data-wa="general" target="_blank" rel="noopener" class="btn btn-wa btn-lg">
@@ -177,8 +177,8 @@
       </div>
       <div class="contacts-list">
         <div><small>WhatsApp</small><span class="phone" id="phoneText"></span></div>
-        <div><small>Адрес</small><span>[ВАШ АДРЕС]</span></div>
-        <div><small>Часы работы</small><span>[ВАШИ ЧАСЫ РАБОТЫ]</span></div>
+        <div><small>Адрес</small><span>[Гагарина 36/2]</span></div>
+        <div><small>Часы работы</small><span>[10:00 - 18:00]</span></div>
       </div>
     </div>
   </section>
@@ -186,7 +186,7 @@
 
 <footer>
   <div class="container footer-in">
-    <span>© Lotos — магазин косметики</span>
+    <span>© Lotos — магазин косметики и одежды</span>
     <a href="#top">Наверх</a>
   </div>
 </footer>
@@ -208,9 +208,9 @@
     <section class="stack" style="gap:12px">
       <h3>Контакты магазина</h3>
       <div class="admin-grid">
-        <div class="admin-field"><label for="adminPhone">WhatsApp (с кодом страны, только цифры)</label><input id="adminPhone" placeholder="77001234567"></div>
-        <div class="admin-field"><label for="adminAddress">Адрес</label><input id="adminAddress" placeholder="Ваш адрес"></div>
-        <div class="admin-field"><label for="adminHours">Часы работы</label><input id="adminHours" placeholder="Пн–Сб, 10:00–19:00"></div>
+        <div class="admin-field"><label for="adminPhone">WhatsApp (+77714503687)</label><input id="adminPhone" placeholder="+77714503687"></div>
+        <div class="admin-field"><label for="adminAddress">Гагарина 36/2</label><input id="adminAddress" placeholder="Гагарина 36/2"></div>
+        <div class="admin-field"><label for="adminHours">10:00 - 18:00</label><input id="adminHours" placeholder="Пн–Сб, 10:00 - 18:00"></div>
       </div>
       <div><button type="button" class="btn btn-accent btn-sm" id="saveSettings">Сохранить контакты</button></div>
     </section>
@@ -256,9 +256,9 @@
 <script>
 /* ============ НАСТРОЙКИ ============ */
 // Номер WhatsApp магазина: только цифры, с кодом страны, без «+» (для Казахстана: 7XXXXXXXXXX)
-var DEFAULT_WHATSAPP_NUMBER = '77000000000';
+var DEFAULT_WHATSAPP_NUMBER = '77714503687';
 var WHATSAPP_NUMBER = DEFAULT_WHATSAPP_NUMBER;
-var SHOP_SETTINGS = { address: '[ВАШ АДРЕС]', hours: '[ВАШИ ЧАСЫ РАБОТЫ]' };
+var SHOP_SETTINGS = { address: '[Гагарина 36/2]', hours: '[10:00 - 18:00]' };
 
 // Товары. Замените названия, описания и цены на свои.
 // cat: face | hair | body | makeup
