@@ -1,8 +1,8 @@
 /* ============ НАСТРОЙКИ ============ */
 // Номер WhatsApp магазина: только цифры, с кодом страны, без «+» (для Казахстана: 7XXXXXXXXXX)
-var DEFAULT_WHATSAPP_NUMBER = '77000000000';
+var DEFAULT_WHATSAPP_NUMBER = '77714503687';
 var WHATSAPP_NUMBER = DEFAULT_WHATSAPP_NUMBER;
-var SHOP_SETTINGS = { address: '[ВАШ АДРЕС]', hours: '[ВАШИ ЧАСЫ РАБОТЫ]' };
+var SHOP_SETTINGS = { address: '[Гагарина 36/2]', hours: '[10:00 - 18:00]' };
 
 // Товары. Замените названия, описания и цены на свои.
 // cat: face | hair | body | makeup
