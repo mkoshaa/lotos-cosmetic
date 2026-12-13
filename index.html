@@ -1,0 +1,516 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lotos — магазин косметики</title>
+<meta name="description" content="Lotos — магазин косметики. Выберите товары и отправьте заказ в WhatsApp.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+<header id="top">
+  <div class="container header-in">
+    <a href="#top" class="logo" aria-label="Lotos — на главную">
+      <svg class="icon" viewBox="0 0 48 40" width="40" height="34" aria-hidden="true">
+        <path d="M24 4 C16 12 16 26 24 34 C32 26 32 12 24 4Z" fill="#A8457A"/>
+        <path d="M21 35 C11 35 4 28 2 19 C12 19 19 25 21 35Z" fill="#A8457A" opacity=".6"/>
+        <path d="M27 35 C37 35 44 28 46 19 C36 19 29 25 27 35Z" fill="#A8457A" opacity=".6"/>
+      </svg>
+      <span>Lotos</span>
+    </a>
+    <nav aria-label="Разделы сайта">
+      <a href="#catalog">Каталог</a>
+      <a href="#how">Как заказать</a>
+      <a href="#about">О магазине</a>
+      <a href="#contacts">Контакты</a>
+    </nav>
+    <div class="header-actions">
+      <button type="button" class="btn btn-outline btn-sm" id="adminOpen">Редактировать сайт</button>
+      <a href="#cart" class="btn cart-link" aria-label="Перейти в корзину">
+        <svg class="icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1 12H6L5 8z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>
+        <span>Корзина</span>
+        <span class="badge" id="cartBadge" hidden>0</span>
+      </a>
+      <a href="#" data-wa="general" target="_blank" rel="noopener" class="btn btn-wa btn-sm">
+        <svg class="icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H10l-4 4v-4H4V5z"/></svg>
+        <span>WhatsApp</span>
+      </a>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="container hero-in">
+      <div class="hero-text">
+        <span class="eyebrow">Магазин косметики</span>
+        <h1>Косметика, которую приятно выбирать</h1>
+        <p class="lead">Lotos — уход и макияж в одном месте. Выберите товары в каталоге и отправьте заказ в WhatsApp: мы ответим, уточним детали и подтвердим заказ.</p>
+        <div class="hero-actions">
+          <a href="#catalog" class="btn btn-accent btn-lg">Смотреть каталог</a>
+          <a href="#" data-wa="general" target="_blank" rel="noopener" class="btn btn-wa btn-lg">
+            <svg class="icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H10l-4 4v-4H4V5z"/></svg>
+            <span>Написать в WhatsApp</span>
+          </a>
+        </div>
+      </div>
+      <div class="hero-art">
+        <svg viewBox="0 0 400 320" role="img" aria-label="Цветок лотоса">
+          <path d="M185 272 C110 285 50 250 30 190 C95 180 160 205 185 272Z" fill="#EBBBD3"/>
+          <path d="M215 272 C290 285 350 250 370 190 C305 180 240 205 215 272Z" fill="#EBBBD3"/>
+          <path d="M190 268 C120 250 80 190 90 110 C150 130 185 190 190 268Z" fill="#D98BB3"/>
+          <path d="M210 268 C280 250 320 190 310 110 C250 130 215 190 210 268Z" fill="#D98BB3"/>
+          <path d="M200 50 C150 110 150 200 200 270 C250 200 250 110 200 50Z" fill="#A8457A"/>
+          <ellipse cx="200" cy="288" rx="150" ry="14" fill="#1F4A3F" opacity=".18"/>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <section class="features" aria-label="Преимущества">
+    <div class="container features-in">
+      <div class="feature">
+        <div class="feature-ico"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H10l-4 4v-4H4V5z"/></svg></div>
+        <div><strong>Ответим в WhatsApp</strong><span>Подскажем с выбором и ответим на вопросы</span></div>
+      </div>
+      <div class="feature">
+        <div class="feature-ico"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1 12H6L5 8z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg></div>
+        <div><strong>Заказ в пару нажатий</strong><span>Корзина сама собирает сообщение для магазина</span></div>
+      </div>
+      <div class="feature">
+        <div class="feature-ico"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M12 3c4 5 6 8 6 11a6 6 0 0 1-12 0c0-3 2-6 6-11z"/></svg></div>
+        <div><strong>Подбор под тип кожи</strong><span>Напишите, что нужно, — предложим варианты</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="catalog">
+    <div class="container section-pad stack" style="gap:32px">
+      <div class="stack" style="gap:12px">
+        <h2 class="section-title">Каталог</h2>
+        <p class="section-lead">Нажмите «В корзину», затем перейдите к заказу — выбранные товары соберутся в сообщение для WhatsApp.</p>
+      </div>
+      <div class="filters" id="filters" role="group" aria-label="Категории товаров"></div>
+      <div class="grid" id="catalogGrid"></div>
+    </div>
+  </section>
+
+  <section id="cart" class="cart">
+    <div class="container section-pad stack" style="gap:32px">
+      <h2 class="section-title">Ваша корзина</h2>
+
+      <div class="cart-empty" id="cartEmpty">
+        <p>В корзине пока пусто. Добавьте товары из каталога или напишите нам — поможем с выбором.</p>
+        <div class="btn-row">
+          <a href="#catalog" class="btn btn-accent">Перейти в каталог</a>
+          <a href="#" data-wa="general" target="_blank" rel="noopener" class="btn btn-wa">
+            <svg class="icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H10l-4 4v-4H4V5z"/></svg>
+            <span>Написать в WhatsApp</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="cart-wrap" id="cartFull" hidden>
+        <div class="cart-lines" id="cartLines"></div>
+        <div class="summary">
+          <div class="total"><span>Итого</span><span id="cartTotal">0 ₸</span></div>
+          <div class="field">
+            <label for="custName">Ваше имя</label>
+            <input id="custName" type="text" autocomplete="name" placeholder="Как к вам обращаться">
+          </div>
+          <div class="field">
+            <label for="custNote">Комментарий к заказу</label>
+            <textarea id="custNote" rows="3" placeholder="Адрес, удобное время, пожелания"></textarea>
+          </div>
+          <a href="#" id="checkout" target="_blank" rel="noopener" class="btn btn-wa btn-lg">
+            <svg class="icon" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H10l-4 4v-4H4V5z"/></svg>
+            <span>Заказать в WhatsApp</span>
+          </a>
+          <button type="button" class="btn btn-outline btn-sm" data-action="clear">Очистить корзину</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="how">
+    <div class="container section-pad stack" style="gap:32px">
+      <h2 class="section-title">Как заказать</h2>
+      <div class="steps">
+        <div class="step"><div class="step-num">1</div><h3>Выберите товары</h3><p>Откройте каталог, отфильтруйте по категории и добавьте нужное в корзину.</p></div>
+        <div class="step"><div class="step-num">2</div><h3>Нажмите «Заказать в WhatsApp»</h3><p>Откроется чат с готовым сообщением: список товаров, количество и сумма.</p></div>
+        <div class="step"><div class="step-num">3</div><h3>Подтвердите заказ</h3><p>Отправьте сообщение — мы ответим, уточним детали и договоримся о получении.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="about">
+    <div class="container section-pad about-in">
+      <div class="about-text">
+        <h2 class="section-title">О магазине Lotos</h2>
+        <p>Lotos — магазин косметики для ежедневного ухода и макияжа. Мы выбираем средства для лица, волос и тела и помогаем подобрать то, что подойдёт именно вам.</p>
+        <p>Не уверены, что выбрать? Напишите нам в WhatsApp — расскажите о своей коже и пожеланиях, и мы предложим варианты.</p>
+        <a href="#" data-wa="general" target="_blank" rel="noopener" class="btn btn-wa">
+          <svg class="icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H10l-4 4v-4H4V5z"/></svg>
+          <span>Задать вопрос</span>
+        </a>
+      </div>
+      <div class="about-panel">
+        <div><strong>Лицо</strong><span>Кремы, сыворотки и средства для умывания</span></div>
+        <div><strong>Волосы и тело</strong><span>Маски, шампуни и лосьоны</span></div>
+        <div><strong>Макияж</strong><span>Тон, помады и бальзамы для губ</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contacts" class="contacts">
+    <div class="container section-pad contacts-in">
+      <div class="contacts-main">
+        <h2 class="section-title">Контакты</h2>
+        <p>Самый быстрый способ связаться с нами — написать в WhatsApp. Ответим на вопросы и примем заказ.</p>
+        <a href="#" data-wa="general" target="_blank" rel="noopener" class="btn btn-wa btn-lg">
+          <svg class="icon" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H10l-4 4v-4H4V5z"/></svg>
+          <span>Написать в WhatsApp</span>
+        </a>
+      </div>
+      <div class="contacts-list">
+        <div><small>WhatsApp</small><span class="phone" id="phoneText"></span></div>
+        <div><small>Адрес</small><span>[ВАШ АДРЕС]</span></div>
+        <div><small>Часы работы</small><span>[ВАШИ ЧАСЫ РАБОТЫ]</span></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container footer-in">
+    <span>© Lotos — магазин косметики</span>
+    <a href="#top">Наверх</a>
+  </div>
+</footer>
+
+<a href="#" data-wa="general" target="_blank" rel="noopener" class="fab" aria-label="Написать в WhatsApp">
+  <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H10l-4 4v-4H4V5z"/></svg>
+</a>
+
+<div class="admin-panel" id="adminPanel" aria-hidden="true">
+  <div class="admin-box">
+    <div class="admin-head">
+      <div>
+        <h2 class="section-title" style="font-size:28px">Редактор магазина</h2>
+        <p class="admin-note">Пока изменения сохраняются только в этом браузере. Облачная синхронизация подключается отдельно..</p>
+      </div>
+      <button type="button" class="btn btn-outline btn-sm" id="adminClose">Закрыть</button>
+    </div>
+
+    <section class="stack" style="gap:12px">
+      <h3>Контакты магазина</h3>
+      <div class="admin-grid">
+        <div class="admin-field"><label for="adminPhone">WhatsApp (с кодом страны, только цифры)</label><input id="adminPhone" placeholder="77001234567"></div>
+        <div class="admin-field"><label for="adminAddress">Адрес</label><input id="adminAddress" placeholder="Ваш адрес"></div>
+        <div class="admin-field"><label for="adminHours">Часы работы</label><input id="adminHours" placeholder="Пн–Сб, 10:00–19:00"></div>
+      </div>
+      <div><button type="button" class="btn btn-accent btn-sm" id="saveSettings">Сохранить контакты</button></div>
+    </section>
+
+    <hr class="admin-divider">
+    <section class="stack" style="gap:12px">
+      <h3 id="productFormTitle">Добавить товар</h3>
+      <input type="hidden" id="editProductId">
+      <div class="admin-grid">
+        <div class="admin-field"><label for="productName">Название товара</label><input id="productName" placeholder="Например, Крем для лица"></div>
+        <div class="admin-field"><label for="productPrice">Цена (₸)</label><input id="productPrice" type="number" min="0" step="1" placeholder="5000"></div>
+        <div class="admin-field"><label for="productCategory">Категория</label><select id="productCategory"><option value="face">Лицо</option><option value="hair">Волосы</option><option value="body">Тело</option><option value="makeup">Макияж</option></select></div>
+        <div class="admin-field"><label for="productImage">Ссылка на фото (необязательно)</label><input id="productImage" type="url" placeholder="https://..."></div>
+      </div>
+      <div class="admin-field"><label for="productDesc">Описание</label><textarea id="productDesc" rows="2" placeholder="Краткое описание товара"></textarea></div>
+      <div class="admin-actions">
+        <button type="button" class="btn btn-accent btn-sm" id="saveProduct">Добавить товар</button>
+        <button type="button" class="btn btn-outline btn-sm" id="cancelProductEdit" hidden>Отменить редактирование</button>
+      </div>
+    </section>
+
+    <hr class="admin-divider">
+    <section class="stack" style="gap:12px">
+      <h3>Товары в каталоге</h3>
+      <div class="admin-products" id="adminProducts"></div>
+    </section>
+
+    <hr class="admin-divider">
+    <section class="stack" style="gap:10px">
+      <h3>Перенос изменений</h3>
+      <p class="admin-note">Чтобы перенести каталог и настройки на другой браузер или устройство, скачайте резервную копию, а затем загрузите её там.</p>
+      <div class="admin-actions">
+        <button type="button" class="btn btn-outline btn-sm" id="exportData">Скачать резервную копию</button>
+        <label class="btn btn-outline btn-sm" for="importData" style="cursor:pointer">Загрузить копию</label>
+        <input id="importData" type="file" accept="application/json" hidden>
+      </div>
+    </section>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+/* ============ НАСТРОЙКИ ============ */
+// Номер WhatsApp магазина: только цифры, с кодом страны, без «+» (для Казахстана: 7XXXXXXXXXX)
+var DEFAULT_WHATSAPP_NUMBER = '77000000000';
+var WHATSAPP_NUMBER = DEFAULT_WHATSAPP_NUMBER;
+var SHOP_SETTINGS = { address: '[ВАШ АДРЕС]', hours: '[ВАШИ ЧАСЫ РАБОТЫ]' };
+
+// Товары. Замените названия, описания и цены на свои.
+// cat: face | hair | body | makeup
+var PRODUCTS = [
+  { id: 'cream',      cat: 'face',   name: 'Увлажняющий крем для лица',    desc: 'Лёгкая текстура для ежедневного ухода',     price: 6900, tint: '#E7A8C6', cap: '#A8457A', bg: '#FBE8F1' },
+  { id: 'serum',      cat: 'face',   name: 'Сыворотка с витамином C',      desc: 'Для ровного тона и сияния кожи',            price: 8500, tint: '#F2C48D', cap: '#B5702A', bg: '#FCEFDD' },
+  { id: 'gel',        cat: 'face',   name: 'Гель для умывания',            desc: 'Мягко очищает кожу каждый день',            price: 3800, tint: '#9CCFC0', cap: '#1F4A3F', bg: '#E3F2EC' },
+  { id: 'mask',       cat: 'hair',   name: 'Питательная маска для волос',  desc: 'Уход для сухих и окрашенных волос',         price: 5200, tint: '#C7B2E0', cap: '#5B3F85', bg: '#EEE6F7' },
+  { id: 'shampoo',    cat: 'hair',   name: 'Восстанавливающий шампунь',    desc: 'Бережное очищение волос и кожи головы',     price: 4300, tint: '#A9C7E8', cap: '#2F5A8C', bg: '#E4EEF9' },
+  { id: 'lotion',     cat: 'body',   name: 'Лосьон для тела',              desc: 'Увлажнение и комфорт на весь день',         price: 4600, tint: '#F1B5A5', cap: '#9A3F2D', bg: '#FBE9E3' },
+  { id: 'foundation', cat: 'makeup', name: 'Тональный флюид',              desc: 'Естественное покрытие на каждый день',      price: 7400, tint: '#E8C9A8', cap: '#7A5230', bg: '#F8EDE0' },
+  { id: 'balm',       cat: 'makeup', name: 'Помада-бальзам',               desc: 'Цвет и уход для губ в одном средстве',      price: 3200, tint: '#E27A9F', cap: '#7A1F45', bg: '#FADCE6' }
+];
+function loadShopData() {
+  try {
+    var raw = JSON.parse(localStorage.getItem('lotos-shop-data') || 'null');
+    if (raw && typeof raw === 'object') {
+      if (Array.isArray(raw.products) && raw.products.length) PRODUCTS = raw.products;
+      if (raw.settings && typeof raw.settings === 'object') {
+        WHATSAPP_NUMBER = String(raw.settings.phone || DEFAULT_WHATSAPP_NUMBER).replace(/\D/g, '');
+        SHOP_SETTINGS.address = raw.settings.address || SHOP_SETTINGS.address;
+        SHOP_SETTINGS.hours = raw.settings.hours || SHOP_SETTINGS.hours;
+      }
+    }
+  } catch (e) {}
+}
+function saveShopData() {
+  try {
+    localStorage.setItem('lotos-shop-data', JSON.stringify({
+      products: PRODUCTS,
+      settings: { phone: WHATSAPP_NUMBER, address: SHOP_SETTINGS.address, hours: SHOP_SETTINGS.hours }
+    }));
+  } catch (e) { alert('Не удалось сохранить данные. Возможно, память браузера заполнена.'); }
+}
+loadShopData();
+
+var CATEGORIES = [
+  { id: 'all',    label: 'Все' },
+  { id: 'face',   label: 'Лицо' },
+  { id: 'hair',   label: 'Волосы' },
+  { id: 'body',   label: 'Тело' },
+  { id: 'makeup', label: 'Макияж' }
+];
+var CAT_LABELS = { face: 'Лицо', hair: 'Волосы', body: 'Тело', makeup: 'Макияж' };
+
+/* ============ СОСТОЯНИЕ ============ */
+var state = { cat: 'all', cart: {} };
+try {
+  var saved = JSON.parse(localStorage.getItem('lotos-cart') || '{}');
+  if (saved && typeof saved === 'object') { state.cart = saved; }
+} catch (e) {}
+
+function saveCart() {
+  try { localStorage.setItem('lotos-cart', JSON.stringify(state.cart)); } catch (e) {}
+}
+
+/* ============ УТИЛИТЫ ============ */
+function $(id) { return document.getElementById(id); }
+function fmt(n) { return n.toLocaleString('ru-RU') + ' ₸'; }
+function esc(s) {
+  return String(s).replace(/[&<>"']/g, function (c) {
+    return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
+  });
+}
+function number() { return String(WHATSAPP_NUMBER).replace(/\D/g, ''); }
+function waUrl(text) { return 'https://wa.me/' + number() + '?text=' + encodeURIComponent(text); }
+function findProduct(id) {
+  for (var i = 0; i < PRODUCTS.length; i++) { if (PRODUCTS[i].id === id) { return PRODUCTS[i]; } }
+  return null;
+}
+function bottle(p, w, h, full) {
+  return '<svg viewBox="0 0 120 140" width="' + w + '" height="' + h + '" aria-hidden="true">' +
+    '<rect x="44" y="6" width="32" height="18" rx="4" fill="' + p.cap + '"/>' +
+    (full ? '<rect x="50" y="22" width="20" height="10" fill="' + p.tint + '"/>' : '') +
+    '<rect x="26" y="30" width="68" height="100" rx="18" fill="' + p.tint + '"/>' +
+    (full ? '<rect x="38" y="62" width="44" height="42" rx="6" fill="#fff" opacity=".88"/>' +
+            '<path d="M60 70 C54 78 54 90 60 96 C66 90 66 78 60 70Z" fill="' + p.cap + '"/>' : '') +
+    '</svg>';
+}
+var toastTimer = null;
+function toast(msg) {
+  var t = $('toast');
+  t.textContent = msg;
+  t.classList.add('show');
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(function () { t.classList.remove('show'); }, 1800);
+}
+
+/* ============ ОТРИСОВКА ============ */
+function renderFilters() {
+  $('filters').innerHTML = CATEGORIES.map(function (c) {
+    return '<button type="button" class="pill" data-action="cat" data-cat="' + c.id + '" aria-pressed="' + (c.id === state.cat) + '">' + esc(c.label) + '</button>';
+  }).join('');
+}
+
+function stepperHtml(p, qty) {
+  return '<div class="stepper">' +
+    '<button type="button" data-action="dec" data-id="' + p.id + '" aria-label="Убрать одну штуку: ' + esc(p.name) + '">−</button>' +
+    '<span>' + qty + '</span>' +
+    '<button type="button" data-action="inc" data-id="' + p.id + '" aria-label="Добавить ещё: ' + esc(p.name) + '">+</button>' +
+    '</div>';
+}
+
+function renderCatalog() {
+  var list = PRODUCTS.filter(function (p) { return state.cat === 'all' || p.cat === state.cat; });
+  $('catalogGrid').innerHTML = list.map(function (p) {
+    var qty = state.cart[p.id] || 0;
+    var control = qty > 0
+      ? stepperHtml(p, qty)
+      : '<button type="button" class="btn btn-accent btn-sm" data-action="add" data-id="' + p.id + '" aria-label="Добавить в корзину: ' + esc(p.name) + '">В корзину</button>';
+    return '<article class="card">' +
+      '<div class="card-img" style="background:' + p.bg + '">' + (p.imageUrl ? '<img src="' + esc(p.imageUrl) + '" alt="' + esc(p.name) + '" style="width:100%;height:100%;object-fit:cover">' : bottle(p, 96, 112, true)) + '</div>' +
+      '<div class="card-body">' +
+        '<span class="card-cat">' + esc(CAT_LABELS[p.cat]) + '</span>' +
+        '<h3>' + esc(p.name) + '</h3>' +
+        '<p class="card-desc">' + esc(p.desc) + '</p>' +
+        '<div class="card-foot"><span class="price">' + fmt(p.price) + '</span>' + control + '</div>' +
+      '</div></article>';
+  }).join('');
+}
+
+function cartLines() {
+  var lines = [];
+  PRODUCTS.forEach(function (p) {
+    var qty = state.cart[p.id] || 0;
+    if (qty > 0) { lines.push({ p: p, qty: qty, sum: p.price * qty }); }
+  });
+  return lines;
+}
+
+function orderText(lines, total) {
+  var text = 'Здравствуйте! Хочу сделать заказ в Lotos:\n' +
+    lines.map(function (l, i) { return (i + 1) + '. ' + l.p.name + ' × ' + l.qty + ' — ' + fmt(l.sum); }).join('\n') +
+    '\nИтого: ' + fmt(total);
+  var name = $('custName').value.trim();
+  var note = $('custNote').value.trim();
+  if (name) { text += '\nИмя: ' + name; }
+  if (note) { text += '\nКомментарий: ' + note; }
+  return text;
+}
+
+function updateCheckoutLink() {
+  var lines = cartLines();
+  var total = lines.reduce(function (s, l) { return s + l.sum; }, 0);
+  $('checkout').href = lines.length ? waUrl(orderText(lines, total)) : waUrl('Здравствуйте! Хочу узнать про косметику Lotos.');
+}
+
+function renderCart() {
+  var lines = cartLines();
+  var count = lines.reduce(function (s, l) { return s + l.qty; }, 0);
+  var total = lines.reduce(function (s, l) { return s + l.sum; }, 0);
+
+  $('cartEmpty').hidden = lines.length > 0;
+  $('cartFull').hidden = lines.length === 0;
+  $('cartBadge').hidden = count === 0;
+  $('cartBadge').textContent = count;
+  $('cartTotal').textContent = fmt(total);
+
+  $('cartLines').innerHTML = lines.map(function (l) {
+    var p = l.p;
+    return '<div class="line">' +
+      '<div class="line-img" style="background:' + p.bg + '">' + (p.imageUrl ? '<img src="' + esc(p.imageUrl) + '" alt="" style="width:100%;height:100%;object-fit:cover;border-radius:12px">' : bottle(p, 30, 35, false)) + '</div>' +
+      '<div class="line-info"><strong>' + esc(p.name) + '</strong><span>' + fmt(p.price) + ' за штуку</span></div>' +
+      stepperHtml(p, l.qty) +
+      '<div class="line-sum">' + fmt(l.sum) + '</div>' +
+      '<button type="button" class="link-btn" data-action="remove" data-id="' + p.id + '" aria-label="Удалить из корзины: ' + esc(p.name) + '">Удалить</button>' +
+      '</div>';
+  }).join('');
+
+  updateCheckoutLink();
+}
+
+function renderAll() {
+  renderFilters();
+  renderCatalog();
+  renderCart();
+}
+
+/* ============ СОБЫТИЯ ============ */
+document.addEventListener('click', function (e) {
+  var el = e.target.closest('[data-action]');
+  if (!el) { return; }
+  var action = el.getAttribute('data-action');
+  var id = el.getAttribute('data-id');
+
+  if (action === 'cat') {
+    state.cat = el.getAttribute('data-cat');
+    renderFilters();
+    renderCatalog();
+    return;
+  }
+  if (action === 'add') {
+    state.cart[id] = (state.cart[id] || 0) + 1;
+    var p = findProduct(id);
+    if (p) { toast('Добавлено в корзину: ' + p.name); }
+  } else if (action === 'inc') {
+    state.cart[id] = (state.cart[id] || 0) + 1;
+  } else if (action === 'dec') {
+    if ((state.cart[id] || 0) <= 1) { delete state.cart[id]; } else { state.cart[id] -= 1; }
+  } else if (action === 'remove') {
+    delete state.cart[id];
+  } else if (action === 'clear') {
+    state.cart = {};
+  }
+  saveCart();
+  renderCatalog();
+  renderCart();
+});
+
+$('custName').addEventListener('input', updateCheckoutLink);
+$('custNote').addEventListener('input', updateCheckoutLink);
+
+/* ============ СТАРТ ============ */
+function refreshContacts() {
+  var generalLink = waUrl('Здравствуйте! Хочу узнать про косметику Lotos.');
+  Array.prototype.forEach.call(document.querySelectorAll('[data-wa="general"]'), function (a) { a.href = generalLink; });
+  $('phoneText').textContent = '+' + number();
+  var phoneEl = $('phoneText');
+  if (phoneEl && phoneEl.parentElement) {
+    var phoneLink = phoneEl.parentElement.querySelector('a');
+    if (!phoneLink) {
+      phoneLink = document.createElement('a');
+      phoneLink.className = 'phone';
+      phoneLink.target = '_blank';
+      phoneLink.rel = 'noopener';
+      phoneEl.replaceWith(phoneLink);
+    }
+    phoneLink.textContent = '+' + number();
+    phoneLink.href = waUrl('Здравствуйте! Хочу узнать про косметику Lotos.');
+  }
+  var contactBlocks = document.querySelectorAll('.contacts-list > div');
+  if (contactBlocks[1]) contactBlocks[1].querySelector('span').textContent = SHOP_SETTINGS.address;
+  if (contactBlocks[2]) contactBlocks[2].querySelector('span').textContent = SHOP_SETTINGS.hours;
+}
+function openAdmin() {
+  $('adminPhone').value = WHATSAPP_NUMBER;
+  $('adminAddress').value = SHOP_SETTINGS.address;
+  $('adminHours').value = SHOP_SETTINGS.hours;
+  renderAdminProducts();
+  $('adminPanel').classList.add('open');
+  $('adminPanel').setAttribute('aria-hidden', 'false');
+}
+function closeAdmin() {
+  $('adminPanel').classList.remove('open');
+  $('adminPanel').setAttribute('aria-hidden', 'true');
+}
+function resetProductForm() {
+  $('editProductId').value = '';
+  $('productName').value = '';
+  $('productPrice').value = '';
+  $('productCategory').value = 'face';
+  $('productImage').value = '';
+  $('productDesc').value = '';
+  $('productFormTitle').textContent = 'Добавить товар';
+  $('saveProduct').t<script src="script.js" defer></script>
