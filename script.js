@@ -7,13 +7,13 @@ var SHOP_SETTINGS = { address: '[Гагарина 36/2]', hours: '[10:00 - 18:00
 // Товары. Замените названия, описания и цены на свои.
 // cat: face | hair | body | makeup
 var PRODUCTS = [
-  { id: 'cream',      cat: 'face',   name: 'Увлажняющий крем для лица',    desc: 'Лёгкая текстура для ежедневного ухода',     price: 6900, tint: '#E7A8C6', cap: '#A8457A', bg: '#FBE8F1' },
+  { id: 'cream',      cat: 'face',   name: 'Увлажняющий крем для лица',    desc: 'Лёгкая текстура для ежедневного ухода',     price: 4000, tint: '#E7A8C6', cap: '#A8457A', bg: '#FBE8F1' },
   { id: 'serum',      cat: 'face',   name: 'Сыворотка с витамином C',      desc: 'Для ровного тона и сияния кожи',            price: 8500, tint: '#F2C48D', cap: '#B5702A', bg: '#FCEFDD' },
   { id: 'gel',        cat: 'face',   name: 'Гель для умывания',            desc: 'Мягко очищает кожу каждый день',            price: 3800, tint: '#9CCFC0', cap: '#1F4A3F', bg: '#E3F2EC' },
   { id: 'mask',       cat: 'hair',   name: 'Питательная маска для волос',  desc: 'Уход для сухих и окрашенных волос',         price: 5200, tint: '#C7B2E0', cap: '#5B3F85', bg: '#EEE6F7' },
   { id: 'shampoo',    cat: 'hair',   name: 'Восстанавливающий шампунь',    desc: 'Бережное очищение волос и кожи головы',     price: 4300, tint: '#A9C7E8', cap: '#2F5A8C', bg: '#E4EEF9' },
   { id: 'lotion',     cat: 'body',   name: 'Лосьон для тела',              desc: 'Увлажнение и комфорт на весь день',         price: 4600, tint: '#F1B5A5', cap: '#9A3F2D', bg: '#FBE9E3' },
-  { id: 'foundation', cat: 'makeup', name: 'Тональный флюид',              desc: 'Естественное покрытие на каждый день',      price: 7400, tint: '#E8C9A8', cap: '#7A5230', bg: '#F8EDE0' },
+  { id: 'foundation', cat: 'makeup', name: 'Тональный флюид',              desc: 'Естественное покрытие на каждый день',      price: 8000, tint: '#E8C9A8', cap: '#7A5230', bg: '#F8EDE0' },
   { id: 'balm',       cat: 'makeup', name: 'Помада-бальзам',               desc: 'Цвет и уход для губ в одном средстве',      price: 3200, tint: '#E27A9F', cap: '#7A1F45', bg: '#FADCE6' }
 ];
 function loadShopData() {
@@ -44,9 +44,10 @@ var CATEGORIES = [
   { id: 'face',   label: 'Лицо' },
   { id: 'hair',   label: 'Волосы' },
   { id: 'body',   label: 'Тело' },
-  { id: 'makeup', label: 'Макияж' }
+  { id: 'makeup', label: 'Макияж' },
+  { id: 'clothes', label: 'Одежда' }
 ];
-var CAT_LABELS = { face: 'Лицо', hair: 'Волосы', body: 'Тело', makeup: 'Макияж' };
+var CAT_LABELS = { face: 'Лицо', hair: 'Волосы', body: 'Тело', makeup: 'Макияж', 'clothes': 'Одежда" };
 
 /* ============ СОСТОЯНИЕ ============ */
 var state = { cat: 'all', cart: {} };
